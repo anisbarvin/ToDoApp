@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Planner</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-800">
+
+    <!-- Main Container -->
+    <main class="max-w-4xl mx-auto px-4 py-10">
+
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-indigo-600 mb-3">My Study Planner</h1>
+
+            <p class="text-slate-500">
+                Organize your learning. Achieve your goals.
+            </p>
+        </header>
+
+        <!-- Task Input Section -->
+        <section class="bg-white rounded-2xl shadow-md p-6 mb-8">
+
+            <h2 class="text-xl font-semibold mb-4"> Add a New Task </h2>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <input type="text" id="entry" placeholder="What do you want to study today?"
+                    class="flex-1 border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-400">
+
+                <button id="add"
+                    class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg transition">
+                    + Add Task
+                </button>
+            </div>
+
+            <p id="feedback" class="text-red-500 text-sm mt-3"></p>
+
+            <button id="undo"
+                class="mt-4 bg-slate-200 hover:bg-slate-300 text-slate-700 px-4 py-2 rounded-lg text-sm transition">
+                Undo Last Task
+            </button>
+        </section>
+
+        <!-- Dashboard -->
+        <section class="mb-8">
+
+            <h2 class="text-xl font-bold mb-4">
+                Task Dashboard
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <!-- Total Tasks -->
+                <div class="bg-white rounded-xl shadow-sm p-5 border-l-4 border-indigo-500">
+                    <p class="text-slate-500 text-sm">Total Tasks</p>
+
+                    <p id="count" class="text-3xl font-bold text-indigo-600 mt-2">
+                        0
+                    </p>
+                </div>
+
+                <!-- Completed Tasks -->
+                <div class="bg-white rounded-xl shadow-sm p-5 border-l-4 border-green-500">
+                    <p class="text-slate-500 text-sm">Completed Tasks</p>
+
+                    <p id="completedCount" class="text-3xl font-bold text-green-600 mt-2">
+                        0
+                    </p>
+                </div>
+
+                <!-- Pending Tasks -->
+                <div class="bg-white rounded-xl shadow-sm p-5 border-l-4 border-orange-500">
+                    <p class="text-slate-500 text-sm">Pending Tasks</p>
+
+                    <p id="pendingCount" class="text-3xl font-bold text-orange-500 mt-2">
+                        0
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Task List -->
+        <section class="bg-white rounded-2xl shadow-md p-6">
+
+            <h2 class="text-xl font-bold mb-5"> My Tasks </h2>
+
+            <ul id="tasks" class="space-y-3">
+                <!-- script js will add tasks here -->
+            </ul>
+            <h6 class="text-slate-500 text-sm mt-5">
+                The task list resets once the page is reloaded
+            </h6>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-slate-400 text-sm mt-10">
+            Keep learning. Keep growing!
+        </footer>
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

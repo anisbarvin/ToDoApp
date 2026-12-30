@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+}
+input {
+  width: 100%;
+}
+button {
+  cursor: pointer;
+}
+/* Undo button disabled styling */
+#undo:disabled {
+  background-color: #cbd5e1;
+  color: #64748b;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Undo button normal hover */
+#undo:not(:disabled):hover {
+  background-color: #cbd5e1;
+}
